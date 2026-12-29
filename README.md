@@ -1,3 +1,5 @@
+**🇧🇷 Português** | [🇺🇸 English](README.en.md)
+
 ![Meu primeiro projeto com Vibe Coding — o site da Montanarini Advocacia no computador e no celular](imagens/capa.png)
 
 # Meu primeiro projeto com Vibe Coding
